@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: KiwiSpeed
+## Notes: Displays current movement speed above the objective frame.
+## Author: Custom
+## Version: 1.0
+## SavedVariables: KiwiSpeedConfig
+
+KiwiSpeed.lua
